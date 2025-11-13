@@ -1,0 +1,9 @@
+pytesseract
+pdf2image
+pandas
+openpyxl
+Pillow
+msal
+requests
+Flask
+python-dotenv
