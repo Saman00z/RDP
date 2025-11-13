@@ -1,0 +1,21 @@
+# Fichiers de configuration sensibles
+.env
+
+# Fichiers de log
+*.log
+
+# Dépendances et caches Python
+__pycache__/
+*.pyc
+
+# Répertoires de sortie générés
+src/output_excel/
+
+# Dépendances et caches du projet Frontend (React + Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Fichiers de l'IDE
+.vscode/
+.idea/
